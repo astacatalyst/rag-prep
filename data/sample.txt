@@ -1,0 +1,10 @@
+Python is a popular programming language.
+It is widely used in data science and artificial intelligence.
+Python supports conditional statements such as if, elif and else.
+It also supports looping statements such as for and while.
+A for loop is used to iterate over a sequence.
+A while loop executes as long as a given condition is true.
+Python provides several built-in data structures.
+Lists are used to store multiple elements in a single variable.
+Dictionaries store data in key-value pairs.
+Functions help us organize reusable blocks of code.
